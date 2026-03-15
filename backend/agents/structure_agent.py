@@ -3,8 +3,6 @@ import os
 
 load_dotenv(dotenv_path="backend/.env")
 
-print("API KEY:", os.getenv("GOOGLE_API_KEY"))
-
 from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.prompts import ChatPromptTemplate
 import json, re
